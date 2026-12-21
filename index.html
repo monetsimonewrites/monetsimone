@@ -196,9 +196,40 @@
 
     .hero-right {
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
       position: relative;
     }
+    .hero-preorder {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 44px;
+    }
+    .hero-preorder-cover { flex-shrink: 0; }
+    .hero-preorder-cover img {
+      display: block;
+      width: 200px;
+      border-radius: 2px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.22);
+    }
+    .hero-preorder-date {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 16px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 10px;
+    }
+    .hero-preorder-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 38px;
+      line-height: 1;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .hero-preorder .btn-primary { white-space: nowrap; }
     .book-stack {
       position: relative;
       display: flex;
@@ -630,10 +661,14 @@
       nav { padding: 0 20px; }
       .nav-links { display: none; }
       #hero { grid-template-columns: 1fr; padding: 48px 20px 40px; gap: 40px; }
-      .hero-right { order: -1; }
-      .book-stack { width: 200px; height: 280px; }
-      .book-stack .book-front { width: 170px; }
-      .book-stack .book-back { width: 155px; }
+      .hero-right { order: -1; padding-bottom: 28px; }
+      .hero-preorder { gap: 18px; margin-bottom: 36px; }
+      .hero-preorder-cover img { width: 140px; }
+      .hero-preorder-title { font-size: 30px; }
+      .hero-preorder .btn-primary { padding: 12px 16px; font-size: 15px; letter-spacing: 1.5px; }
+      .book-stack { justify-content: center; gap: 16px; }
+      .book-stack .book-front { width: 140px; }
+      .book-stack .book-back { width: 140px; }
       #books { padding: 60px 20px; }
       .section-header { flex-direction: column; gap: 8px; }
       .section-sub { margin-left: 0; }
@@ -666,8 +701,8 @@
   <!-- TICKER -->
   <div class="ticker" aria-hidden="true">
     <div class="ticker-inner">
-      <span class="accent">★</span><span>Starting Lineup Series</span><span class="accent">·</span><span>Sports Romance</span><span class="accent">·</span><span>Monet Simone</span><span class="accent">·</span><span>Beyond the Arc — Available Now</span><span class="accent">·</span><span>The Long Game — Available Now</span><span class="accent">·</span><span>Writing love stories where Black women win — always</span><span class="accent">·</span>
-      <span class="accent">★</span><span>Starting Lineup Series</span><span class="accent">·</span><span>Sports Romance</span><span class="accent">·</span><span>Monet Simone</span><span class="accent">·</span><span>Beyond the Arc — Available Now</span><span class="accent">·</span><span>The Long Game — Available Now</span><span class="accent">·</span><span>Writing love stories where Black women win — always</span><span class="accent">·</span>
+      <span class="accent">★</span><span>Starting Lineup Series</span><span class="accent">·</span><span>Sports Romance</span><span class="accent">·</span><span>Monet Simone</span><span class="accent">·</span><span>Beyond the Arc — Available Now</span><span class="accent">·</span><span>The Long Game — Available Now</span><span class="accent">·</span><span>Off Limits, On Sight — Pre-Order Now</span><span class="accent">·</span><span>Writing love stories where Black women win — always</span><span class="accent">·</span>
+      <span class="accent">★</span><span>Starting Lineup Series</span><span class="accent">·</span><span>Sports Romance</span><span class="accent">·</span><span>Monet Simone</span><span class="accent">·</span><span>Beyond the Arc — Available Now</span><span class="accent">·</span><span>The Long Game — Available Now</span><span class="accent">·</span><span>Off Limits, On Sight — Pre-Order Now</span><span class="accent">·</span><span>Writing love stories where Black women win — always</span><span class="accent">·</span>
     </div>
   </div>
 
@@ -710,6 +745,14 @@
       </div>
     </div>
     <div class="hero-right fade-up" style="transition-delay:0.2s">
+      <div class="hero-preorder">
+        <a href="https://www.amazon.com/dp/B0HW56HBCP" target="_blank" rel="noopener" class="hero-preorder-cover"><img src="off-limits-on-sight-cover.jpg" alt="Off Limits, On Sight by Monet Simone" /></a>
+        <div>
+          <p class="hero-preorder-date">Out Jan 1</p>
+          <h2 class="hero-preorder-title">Off Limits, On Sight</h2>
+          <a href="https://www.amazon.com/dp/B0HW56HBCP" target="_blank" rel="noopener" class="btn-primary">Pre-Order Now →</a>
+        </div>
+      </div>
       <div class="book-stack">
         <img src="beyond-the-arc.png" alt="Beyond the Arc by Monet Simone" class="book-front" />
         <img src="the-long-game-cover.jpg" alt="The Long Game by Monet Simone" class="book-back" />
